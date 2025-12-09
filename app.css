@@ -10,10 +10,16 @@ body{
     font-size: 50px;
     color: gray;
     cursor: pointer;
-    gap: 20px;
     transition: color 0.3s;
+    margin-left: 10px;
 }
 
 .star.filled{
     color: gold;
+}
+
+p{
+    text-align: center;
+    font-size: 24px;
+    margin-top: 20px;
 }
