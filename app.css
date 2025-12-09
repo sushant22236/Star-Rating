@@ -1,0 +1,15 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.star{
+    font-size: 50px;
+    color: gray;
+    cursor: pointer;
+    gap: 20px;
+    transition: color 0.3s;
+}

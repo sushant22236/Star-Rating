@@ -1,4 +1,4 @@
-alert("Hello");
+
 const TOTAL_STAR = 5
 const startContainer = document.getElementById('starContainer')
 
